@@ -1,0 +1,172 @@
+/* ==========================================================================
+   CAREFLOW ADMIN DASHBOARD & DIRECTORY VIEWS
+   ========================================================================== */
+
+.admin-overview-grid {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.admin-quick-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-quick-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--cf-border);
+  transition: background-color 0.14s ease;
+}
+
+.admin-quick-item:last-child {
+  border-bottom: none;
+}
+
+.admin-quick-item:hover {
+  background-color: var(--cf-bg-subtle);
+}
+
+.admin-quick-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-quick-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--cf-radius-md);
+  background-color: var(--cf-bg-subtle);
+  border: 1px solid var(--cf-border);
+  color: var(--cf-accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.admin-quick-icon.is-danger {
+  color: var(--cf-danger-text);
+  background-color: var(--cf-danger-bg);
+  border-color: var(--cf-danger-border);
+}
+
+.admin-quick-text strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--cf-text-primary);
+}
+
+.admin-quick-text span {
+  display: block;
+  font-size: 12px;
+  color: var(--cf-text-muted);
+}
+
+.admin-quick-arrow {
+  color: var(--cf-text-faint);
+  font-size: 16px;
+  transition: transform 0.14s ease, color 0.14s ease;
+}
+
+.admin-quick-item:hover .admin-quick-arrow {
+  transform: translateX(3px);
+  color: var(--cf-accent);
+}
+
+/* Directory Card Grids (Doctors & Departments) */
+.cf-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.cf-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.cf-doctor-card {
+  background-color: var(--cf-bg-surface);
+  border: 1px solid var(--cf-border);
+  border-radius: var(--cf-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--cf-shadow-xs);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.cf-doctor-card:hover {
+  border-color: var(--cf-border-strong);
+  box-shadow: var(--cf-shadow-sm);
+}
+
+.cf-doctor-media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: var(--cf-bg-muted);
+  overflow: hidden;
+  border-bottom: 1px solid var(--cf-border);
+  position: relative;
+}
+
+.cf-doctor-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.cf-doctor-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.cf-doctor-body h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--cf-text-primary);
+}
+
+.cf-doctor-qual {
+  font-size: 13px;
+  color: var(--cf-text-secondary);
+}
+
+.cf-dept-desc {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--cf-text-secondary);
+}
+
+@media (max-width: 1120px) {
+  .admin-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cf-directory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .cf-directory-grid {
+    grid-template-columns: 1fr;
+  }
+}

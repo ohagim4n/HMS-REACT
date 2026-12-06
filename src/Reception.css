@@ -1,0 +1,98 @@
+/* ==========================================================================
+   CAREFLOW RECEPTION WORKSPACE
+   ========================================================================== */
+
+.reception-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.reception-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.reception-section-head h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--cf-text-primary);
+}
+
+.reception-section-head p {
+  font-size: 13px;
+  color: var(--cf-text-muted);
+  margin-top: 2px;
+}
+
+.reception-dept-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.reception-dept-card {
+  background-color: var(--cf-bg-surface);
+  border: 1px solid var(--cf-border);
+  border-radius: var(--cf-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--cf-shadow-xs);
+  display: flex;
+  flex-direction: column;
+}
+
+.reception-dept-media {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: var(--cf-bg-muted);
+  overflow: hidden;
+  border-bottom: 1px solid var(--cf-border);
+}
+
+.reception-dept-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.reception-dept-body {
+  padding: 15px 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reception-dept-body h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--cf-text-primary);
+}
+
+.reception-dept-body p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--cf-text-secondary);
+}
+
+.reception-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 16px;
+  border-top: 1px solid var(--cf-border);
+}
+
+@media (max-width: 1050px) {
+  .reception-dept-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .reception-dept-grid {
+    grid-template-columns: 1fr;
+  }
+}

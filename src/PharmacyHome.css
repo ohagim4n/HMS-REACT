@@ -1,0 +1,79 @@
+/* ==========================================================================
+   CAREFLOW PHARMACY & BILLING
+   ========================================================================== */
+
+.pharmacy-bill-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.95fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.pharmacy-modal-table-wrap {
+  border: 1px solid var(--cf-border);
+  border-radius: var(--cf-radius-md);
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.pharmacy-bill-summary {
+  background-color: var(--cf-bg-subtle);
+  border: 1px solid var(--cf-border);
+  border-radius: var(--cf-radius-lg);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pharmacy-bill-summary h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--cf-text-primary);
+}
+
+.pharmacy-bill-total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid var(--cf-border);
+}
+
+.pharmacy-bill-total-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--cf-text-secondary);
+}
+
+.pharmacy-bill-total-value {
+  font-family: var(--cf-font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--cf-text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.pharmacy-qty-box {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pharmacy-qty-meta {
+  font-size: 13px;
+  color: var(--cf-text-secondary);
+}
+
+.pharmacy-qty-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+@media (max-width: 820px) {
+  .pharmacy-bill-layout {
+    grid-template-columns: 1fr;
+  }
+}

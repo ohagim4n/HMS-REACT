@@ -1,0 +1,6 @@
+/* Uses shared design-system.css tokens and table primitives */
+.rx-notes-cell {
+  max-width: 420px;
+  color: var(--cf-text-secondary);
+  line-height: 1.5;
+}

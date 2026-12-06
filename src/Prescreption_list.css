@@ -1,0 +1,6 @@
+/* Uses shared design-system.css table and search primitives */
+.pres-med-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}

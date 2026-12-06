@@ -1,0 +1,9 @@
+/* Uses shared design-system.css form primitives */
+.pharmacy-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--cf-border);
+}

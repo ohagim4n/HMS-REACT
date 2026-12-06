@@ -1,0 +1,135 @@
+/* ==========================================================================
+   CAREFLOW PATIENT PORTAL NAVIGATION
+   ========================================================================== */
+
+.patient-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--cf-bg-app);
+}
+
+.patient-nav {
+  position: sticky;
+  top: 0;
+  z-index: 950;
+  height: 70px;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--cf-border);
+}
+
+.patient-nav-inner {
+  width: 100%;
+  max-width: 1240px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.patient-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.patient-brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background-color: var(--cf-accent);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.patient-brand-text strong {
+  display: block;
+  font-family: var(--cf-font-display);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--cf-text-primary);
+}
+
+.patient-brand-text span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--cf-text-muted);
+}
+
+.patient-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.patient-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: var(--cf-radius-md);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--cf-text-secondary);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.patient-nav-link:hover {
+  background-color: var(--cf-bg-muted);
+  color: var(--cf-text-primary);
+}
+
+.patient-nav-link.is-active {
+  background-color: var(--cf-accent-light);
+  color: var(--cf-accent);
+  font-weight: 600;
+}
+
+.patient-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.patient-mobile-toggle {
+  display: none;
+}
+
+.patient-mobile-drawer {
+  display: none;
+}
+
+.patient-main {
+  flex: 1;
+}
+
+@media (max-width: 920px) {
+  .patient-nav-links,
+  .patient-nav-actions {
+    display: none;
+  }
+
+  .patient-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .patient-mobile-drawer.is-open {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 24px 18px;
+    background-color: var(--cf-bg-surface);
+    border-bottom: 1px solid var(--cf-border);
+  }
+}
